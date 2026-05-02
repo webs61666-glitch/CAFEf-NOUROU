@@ -1,0 +1,290 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Café Délices</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+    html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* hauteur du nav */
+}
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f5f0e6;
+  color: #333;
+}
+
+header {
+  background: #5a2d0c;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+  background: #3b1d08;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+#commande {
+  background: #fff3e6;
+  padding: 50px 20px;
+  border-radius: 20px;
+  max-width: 700px;
+  margin: 40px auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+#commande h2 {
+  margin-bottom: 25px;
+  color: #5a2d0c;
+}
+
+#commande form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+#commande input,
+#commande select {
+  padding: 12px 15px;
+  border: 2px solid #e0c7b1;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+#commande input:focus,
+#commande select:focus {
+  border-color: #5a2d0c;
+  box-shadow: 0 0 8px rgba(90,45,12,0.3);
+}
+
+#commande button {
+  background: linear-gradient(45deg, #5a2d0c, #a0522d);
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#commande button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+#confirmation {
+  font-weight: 600;
+  color: green;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 14px 20px;
+}
+
+nav a:hover {
+  background: #5a2d0c;
+}
+.hero {
+  background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1400&q=80') no-repeat center center/cover;
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+  position: relative;
+}
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+button {
+  background: #5a2d0c;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+#panier {
+  padding: 20px;
+  background: #fff3e6;
+  max-width: 600px;
+  margin: auto;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #3b1d08;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1 style="color: #ffffff ; font-size: 50px; font-style: italic;">☕ Café NOUROU</h1>
+  <p>Café en poudre premium en sachets</p>
+</header>
+
+<nav style="background: #3b1d08; display: flex; justify-content: center; flex-wrap: wrap;">
+  <a href="icafénourou.html">Accueil</a>
+  <a href="produits.html">Produits</a>
+  <a href="panier.html">Commander</a>
+</nav>
+
+<!-- PRODUITS -->
+<section id="produits">
+  <h2 style="text-align:center; text-decoration: underline;">Nos Cafés en Sachets</h2>
+  <p style="text-align:center; ">NOUS VENDONS DES CAFÉS DE QUALITÉ SUPÉRIEURE ET DIFFÉRENTS QUANTITÉS</p>
+
+  <div class="menu">
+
+    <div class="card">
+      <img src="2.jpg">
+      <div style="margin-top: 10px;  text-align: center; ">
+      <h3>Café NOUROU</h3>
+      <p style="color: #3b1d08;">Sachet de café en poudre de  250g</p>
+      <p style="color: red;"><b>1.500 CFA</b></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="3.jpg">
+      <div style="margin-top: 10px;  text-align: center; ">
+        <h3>Café NOUROU</h3>
+      <p  style="color: #3b1d08;">Sachet de café en poudre de  500g</p>
+      <p style="color: red;"><b>2.750 CFA</b></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="4.jpg">
+      <div style="margin-top: 10px;  text-align: center; ">
+      <h3>Café NOUROU</h3>
+      <p style="color: #3b1d08;">Sachet de café en poudre de  1kg</p>
+      <p style="color: red;"><b>5.500CFA</b></p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<footer>
+  <p>&copy; 2026 Café NOUROU</p>
+</footer>
+
+<script>
+function envoyerCommande(e) {
+  e.preventDefault();
+
+  const nom = document.getElementById("nom").value;
+  const tel = document.getElementById("telephone").value;
+  const produit = document.getElementById("produit").value;
+  const quantite = document.getElementById("quantite").value;
+
+  if (!produit) return;
+
+  const message = `Merci ${nom} ☕<br>
+  Votre commande de ${quantite} ${produit}(s) a été enregistrée.<br>
+  Nous vous contacterons au ${tel}.`;
+
+  document.getElementById("confirmation").innerHTML = message;
+
+  document.querySelector("form").reset();
+}
+</script>
+
+<footer>
+  <p>&copy; 2025 Café Délices</p>
+</footer>
+
+<script>
+const panier = [];
+const prix = {
+  "Café Classique": 1000,
+  "Café Fort": 1500,
+  "Café Gingembre": 1200
+};
+
+function commander(produit) {
+  panier.push(produit);
+  afficher();
+}
+
+function supprimer(index) {
+  panier.splice(index, 1);
+  afficher();
+}
+
+function afficher() {
+  const liste = document.getElementById("liste-panier");
+  const total = document.getElementById("total");
+  const compteur = document.getElementById("compteur");
+
+  liste.innerHTML = "";
+  let somme = 0;
+
+  panier.forEach((p, i) => {
+    const li = document.createElement("li");
+    li.textContent = p + " - " + prix[p] + " CFA";
+
+    const btn = document.createElement("button");
+    btn.textContent = "❌";
+    btn.onclick = () => supprimer(i);
+
+    li.appendChild(btn);
+    liste.appendChild(li);
+
+    somme += prix[p];
+  });
+
+  total.textContent = "Total : " + somme + " CFA";
+  compteur.textContent = panier.length;
+}
+</script>
+
+</body>
+</html>
